@@ -1,0 +1,20 @@
+schema: 1
+id: org.fleet.mediainfo
+name: MediaInfo
+description: Inspect media files with MediaInfo.
+version: 1.0.0
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - torrents.read
+  - files.mediainfo
+  - storage.read
+  - storage.write
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/mediainfo-worker
+  protocol: jsonrpc-2

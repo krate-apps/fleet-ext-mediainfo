@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.mediainfo",
+  "pages": [
+    {
+      "id": "inspect",
+      "title": "MediaInfo",
+      "route": "/ext/org.fleet.mediainfo/inspect"
+    }
+  ],
+  "actions": [
+    {
+      "id": "run-mediainfo",
+      "label": "Inspect file",
+      "target": "global",
+      "primary": true
+    }
+  ],
+  "panels": [
+    {
+      "id": "mediainfo-settings",
+      "title": "MediaInfo",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "mediainfo-run",
+      "title": "Inspect media file",
+      "fields": [
+        {
+          "name": "hash",
+          "label": "Torrent hash (optional if path set)",
+          "kind": "text",
+          "placeholder": "infohash…"
+        },
+        {
+          "name": "index",
+          "label": "File index (0-based)",
+          "kind": "number",
+          "advanced": true
+        },
+        {
+          "name": "path",
+          "label": "Absolute path under download roots (optional)",
+          "kind": "text",
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Run MediaInfo on a torrent file or path."
+    }
+  ]
+}
