@@ -1,0 +1,12 @@
+{
+  "actions.run-mediainfo.label": "Inspect fichier",
+  "forms.mediainfo-run.description": "Run MediaInfo on a torrent fichier or path.",
+  "forms.mediainfo-run.fields.hash.label": "Torrent hash (optionnel if chemin set)",
+  "forms.mediainfo-run.fields.hash.placeholder": "infohash…",
+  "forms.mediainfo-run.fields.index.label": "Fichier index (0-based)",
+  "forms.mediainfo-run.fields.path.label": "Absolute chemin under téléchargement roots (optionnel)",
+  "forms.mediainfo-run.fields.path.placeholder": "/data/downloads",
+  "forms.mediainfo-run.title": "Inspect media fichier",
+  "pages.inspect.title": "MediaInfo",
+  "panels.mediainfo-settings.title": "MediaInfo"
+}

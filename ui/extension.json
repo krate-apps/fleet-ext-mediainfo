@@ -1,17 +1,17 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.mediainfo",
   "pages": [
     {
       "id": "inspect",
-      "title": "MediaInfo",
+      "title": "pages.inspect.title",
       "route": "/ext/org.fleet.mediainfo/inspect"
     }
   ],
   "actions": [
     {
       "id": "run-mediainfo",
-      "label": "Inspect file",
+      "label": "actions.run-mediainfo.label",
       "target": "global",
       "primary": true
     }
@@ -19,35 +19,35 @@
   "panels": [
     {
       "id": "mediainfo-settings",
-      "title": "MediaInfo",
+      "title": "panels.mediainfo-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "mediainfo-run",
-      "title": "Inspect media file",
+      "title": "forms.mediainfo-run.title",
       "fields": [
         {
           "name": "hash",
-          "label": "Torrent hash (optional if path set)",
+          "label": "forms.mediainfo-run.fields.hash.label",
           "kind": "text",
-          "placeholder": "infohash…"
+          "placeholder": "forms.mediainfo-run.fields.hash.placeholder"
         },
         {
           "name": "index",
-          "label": "File index (0-based)",
+          "label": "forms.mediainfo-run.fields.index.label",
           "kind": "number",
           "advanced": true
         },
         {
           "name": "path",
-          "label": "Absolute path under download roots (optional)",
+          "label": "forms.mediainfo-run.fields.path.label",
           "kind": "text",
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.mediainfo-run.fields.path.placeholder"
         }
       ],
-      "description": "Run MediaInfo on a torrent file or path."
+      "description": "forms.mediainfo-run.description"
     }
   ]
 }
